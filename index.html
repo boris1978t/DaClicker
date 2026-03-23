@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaClickerMazafaka | Speed Game</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-bolt-lightning"></i>
+                <h1>DaClicker<span>Mazafaka</span></h1>
+            </div>
+            <button id="results-btn" class="btn-secondary">
+                <i class="fa-solid fa-trophy"></i> Results
+            </button>
+        </header>
+
+        <main class="game-area">
+            <div class="status-display">
+                <div class="player-score" id="last-score-display">Last: 0.000s</div>
+            </div>
+
+            <div class="timer-container">
+                <span id="timer">00.000</span>
+                <span class="unit">s</span>
+            </div>
+
+            <div class="controls">
+                <div class="input-wrapper">
+                    <input type="text" id="player-name" placeholder="Enter Username" maxlength="12">
+                    <span class="input-glow pulse"></span>
+                </div>
+                <button id="action-btn" class="game-btn idle">START</button>
+            </div>
+        </main>
+
+        <!-- Results Modem/Overlay -->
+        <div id="results-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2><i class="fa-solid fa-crown text-warning"></i> Leaderboard</h2>
+                    <button class="close-btn">&times;</button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Player</th>
+                                <th>Time</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="leaderboard-body">
+                            <!-- Data injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game App Module -->
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
